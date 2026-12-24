@@ -1,0 +1,34 @@
+[
+  {
+    "uuid": "d0edee70-eaf0-383d-9c28-e90d3046caf4",
+    "name": "MCSProbe806",
+    "created": "2026-08-21 22:44:07 +0000",
+    "source": "Server",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "uuid": "80f432b1-e8dc-3f68-bca4-b1fe4dcc78f1",
+    "name": "herobrine",
+    "created": "2026-08-20 21:46:32 +0000",
+    "source": "Server",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "uuid": "4d5be600-d3de-3ed4-9a88-c68b10c1d61d",
+    "name": "MCSProbe300",
+    "created": "2026-08-20 21:48:53 +0000",
+    "source": "Server",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  },
+  {
+    "uuid": "0ed62306-1335-36f4-89a8-e289a75e6e54",
+    "name": "Cornbread2100_",
+    "created": "2026-08-20 21:48:19 +0000",
+    "source": "Server",
+    "expires": "forever",
+    "reason": "Banned by an operator."
+  }
+]
